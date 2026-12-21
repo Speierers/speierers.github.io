@@ -145,7 +145,7 @@
     #strong[Staff Research Engineer], Meta - XR Graphics -- Lausanne, Switzerland
   ],
   [
-    2026 -- present
+    2026 -- Feb 2027
   ],
   main-column-second-row: [
     - Physics-based inverse rendering and neural rendering research
