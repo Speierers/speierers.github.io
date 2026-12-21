@@ -6,7 +6,7 @@
   name: "Sébastien Speierer",
   title: "Sébastien Speierer - CV",
   footer: context { [#emph[Sébastien Speierer -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in June 2026] ],
+  top-note: [ #emph[Last updated in December 2026] ],
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "a4",
@@ -148,7 +148,9 @@
     2026 -- Feb 2027
   ],
   main-column-second-row: [
-    - Physics-based inverse rendering and neural rendering research
+    #set par(justify: false)
+    #set text(hyphenate: false)
+    - Neural rendering research on 3D/4D Gaussian splatting for volumetric media and 4D video, leveraging generative video model priors and video codec compression
   ],
 )
 
